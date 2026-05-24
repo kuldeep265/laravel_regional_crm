@@ -76,6 +76,7 @@
                         <td class="px-5 py-3.5">
                             <span class="text-xs px-2.5 py-1 rounded-full font-medium badge-{{ $customer->status_color }}">{{ __('app.status.'.$customer->status) }}</span>
                         </td>
+                        //commit
                         <td class="px-5 py-3.5 text-gray-600">
                             @if($customer->preferred_language)
                             {{ config('languages.supported.'.$customer->preferred_language.'.flag','') }}
